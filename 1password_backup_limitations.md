@@ -19,7 +19,7 @@ The 1Password CLI's `op item list` command (which we use) **intentionally does N
 ```json
 {
   "title": "Gmail",
-  "additional_information": "ranjhaniharshal02@gmail.com",  ← Username
+  "additional_information": "xyz@gmail.com",  ← Username
   "category": "LOGIN",
   "urls": [{"href": "https://google.com"}],
   "tags": ["Socials"]
